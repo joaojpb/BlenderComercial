@@ -1,3 +1,16 @@
+# Continuidade atual — cena 019
+
+- Cena principal scenes/019_bordeaux_final.blend.
+- Render de avaliação renders/019_bordeaux_final.png (3000 × 4500,
+  192 amostras, Cycles). Lente de 100 mm.
+- Produto Bordeaux com vinho tinto, cápsula e rótulo aprovados na revisão 018.
+- Preserve as iluminações independentes do vidro, da cápsula e do rótulo.
+- Controles de reflexão do rótulo e do bocal calibrados para a câmera e
+  as dimensões atuais. Recalibre se mudar o enquadramento ou o produto.
+- Prévias de 480 × 720 e 16 amostras com --test.
+- Scripts scripts/finalize_bordeaux_019.py e scripts/render_bordeaux_019.py.
+- Texturas e mapas necessários empacotados no arquivo Blender.
+
 # Continuidade atual — cena 018
 
 - Cena principal scenes/018_bordeaux_hot_stamping.blend.

@@ -1,3 +1,19 @@
+CONTINUIDADE ATUAL — CENA 019
+
+Abra scenes/019_bordeaux_final.blend. A cena consolida a versão aprovada
+da garrafa Bordeaux Cavallo de vinho tinto, com a câmera de 100 mm e
+o estúdio de reflexos controlados. A iluminação da cápsula e a do
+rótulo são independentes da iluminação do vidro. O rótulo tem papel
+texturizado e hot stamping metálico com relevo próprio.
+
+O render de avaliação é renders/019_bordeaux_final.png, 3000 × 4500
+e 192 amostras. Use scripts/render_bordeaux_019.py com --test para
+prévias rápidas de 480 × 720 e 16 amostras.
+
+Os ajustes de reflexão do rótulo e do bocal dependem da geometria
+e da câmera atuais. Preserve a cena 019 como referência aprovada
+antes de experimentar uma nova configuração.
+
 CONTINUIDADE ATUAL — CENA 018
 
 Abra scenes/018_bordeaux_hot_stamping.blend. O dourado usa uma folha

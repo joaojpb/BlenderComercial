@@ -1,3 +1,39 @@
+# Cena 019 — Garrafa Bordeaux final para avaliação
+
+O modelo Cavallo de vinho tinto está consolidado em
+scenes/019_bordeaux_final.blend, derivado da cena 018 aprovada.
+O render inteiro está em renders/019_bordeaux_final.png, com
+3000 × 4500 pixels, 192 amostras, Cycles e lente de 100 mm.
+
+## Estado atual do produto
+
+- Perfil Bordeaux com base detalhada, vinho tinto e cápsula modelados.
+- Estúdio sem chão e sem contraluz, com parede de rebatedor à esquerda
+  e papel vegetal com softbox à direita.
+- Cápsula polilaminada acetinada, com relevo no bocal e iluminação
+  exclusiva. A correção de contraste do bocal está orientada para a
+  câmera de produto.
+- Rótulo de papel texturizado com hot stamping metálico independente,
+  rebatedor curvo e inclinado, mais luz rasante exclusiva.
+- A separação da reflexão do rótulo usa a posição e as dimensões da
+  garrafa atual. Recalibre esse controle caso altere a posição ou as
+  dimensões do rótulo.
+- Materiais e imagens necessários estão empacotados no arquivo Blender.
+
+## Renderização
+
+O script scripts/render_bordeaux_019.py usa a qualidade de avaliação
+gravada na cena. O argumento --test reduz a renderização para
+480 × 720 e 16 amostras, mantendo a lente e o enquadramento.
+Exemplo para executar a partir da raiz do repositório:
+
+```powershell
+& $blender -b ./scenes/019_bordeaux_final.blend --python-exit-code 1 -P ./scripts/render_bordeaux_019.py -- ./renders/019_bordeaux_final.png
+```
+
+O script scripts/finalize_bordeaux_019.py reproduz a consolidação
+a partir da cena 018. As cenas anteriores permanecem no histórico.
+
 # Cena 018 — Hot stamping metálico
 
 Abra scenes/018_bordeaux_hot_stamping.blend. O material dourado tem
