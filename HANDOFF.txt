@@ -1,0 +1,117 @@
+WINE COMMERCIAL STUDIO — CONTINUIDADE DO PROJETO
+Atualizado em 17/12/2026
+
+ESTADO ATUAL
+O projeto está na Fase 04, com uma cena fotográfica de garrafa Bordeaux
+CAVALLO Reserva Especial. Abra scenes/004_photorealistic_bottle.blend.
+As versões 001, 002, 003 e 004_reference_studio foram preservadas.
+O arquivo usa metros internamente e exibe milímetros. O vidro mede
+300 x 75 mm e o líquido fechado mede 750,0 mL.
+
+O QUE FOI FEITO
+O vidro foi reconstruído com espessura variável, ombros contínuos,
+acabamento do gargalo, fundo côncavo e anel de apoio. O vinho tem
+absorção volumétrica, menisco e superfície horizontal. O plano central
+fica 15 mm abaixo da rolha. No ponto mais alto do menisco a distância
+é 14,55 mm. A interface usa IOR 1,50 para vidro e 1,345 para vinho.
+O volume do vinho avança 8 micrômetros no vidro para evitar uma camada
+de ar artificial. O shader seleciona a relação de IOR na parede interna.
+As absorções foram ajustadas visualmente para a fotografia e não são
+medições laboratoriais de uma garrafa ou vinho específicos.
+
+A cápsula tem uma casca fina de alumínio acetinado, pequenas marcas de
+conformação e acabamento de fechamento. O papel usa fibras e rugosidade
+procedurais. A arte CAVALLO e as máscaras de tinta, ouro e relevo ficam
+separadas em assets/labels e estão empacotadas na cena. A folha dourada
+responde à luz por material metálico, sem brilho desenhado.
+
+O estúdio tem painéis graduais, luzes vinculadas ao papel e ao dourado,
+fundo infinito e três câmeras. O contrarrótulo opcional está desativado
+na cena fotográfica. Os painéis de controle laterais permanecem disponíveis
+na coleção do estúdio com visibilidade especular e de transmissão desligada.
+As vistas frontal e macro usam a camada Front and macro. A vista de três
+quartos usa Three-quarter, com uma cópia vinculada do rótulo girada em torno
+da garrafa para manter a arte centralizada diante da câmera. A malha e os
+materiais são compartilhados entre as duas orientações.
+
+ARQUIVOS IMPORTANTES
+scenes/                 Cenas editáveis e versões anteriores
+assets/labels/          SVGs e máscaras PNG de alta resolução
+renders/004_photo_*.png  Vistas finais frontal, três quartos e macro
+renders/diagnostics/    Testes de vidro vazio, vinho, absorção, contraluz,
+                        cápsula e papel/dourado
+references/             Relatórios de validação
+scripts/                Construção, refinamento, render e validação
+README.md               Histórico e comandos das versões anteriores
+
+CONTINUAR EM OUTRO COMPUTADOR
+Instale Blender 5.1 ou versão compatível. Clone este repositório e abra a
+cena 004. Os mapas estão empacotados no .blend. Para editar via MCP,
+instale e conecte o addon MCP for Blender ao Codex na máquina nova.
+A configuração MCP e os drivers de GPU são locais e não vêm no Git.
+Em Preferences > System, selecione OptiX e a GPU NVIDIA disponível.
+Em Render Properties, use Cycles e GPU Compute. O script de render exige
+OptiX disponível. Sem GPU NVIDIA, altere o script para usar CPU antes de
+renderizar. A edição e a validação de malha funcionam sem OptiX.
+
+Comandos PowerShell na raiz do projeto, ajustando o caminho do executável
+conforme a instalação
+
+  $blender = "C:\Program Files\Blender Foundation\Blender 5.1\blender.exe"
+  & $blender -b .\scenes\004_photorealistic_bottle.blend --python-exit-code 1 -P .\scripts\validate_photorealistic.py
+  & $blender -b .\scenes\004_photorealistic_bottle.blend --python-exit-code 1 -P .\scripts\render_photorealistic.py -- --preview
+  & $blender -b .\scenes\004_photorealistic_bottle.blend --python-exit-code 1 -P .\scripts\render_photorealistic.py -- --final
+
+No macOS/Linux, use o executável blender com os mesmos argumentos e
+caminhos com barras normais. O parâmetro --view aceita front, quarter,
+macro ou all. O render final usa 2400 x 3600 nas vistas completas e
+2400 x 3000 no macro. O script seleciona a camada correta para cada vista.
+Para testes ópticos em baixa resolução, use --diagnostics.
+
+PARA TROCAR O RÓTULO
+Substitua os mapas de imagem no material Cavallo e mantenha LabelUV.
+Use sRGB para arte colorida e Non-Color para máscaras de tinta, ouro e
+relevo. As duas orientações compartilham a malha e o material. Ajuste
+a geometria e as máscaras juntas se a proporção física mudar. Empacote
+as novas imagens no arquivo Blender antes de versionar.
+
+PROBLEMAS ENCONTRADOS E SOLUÇÕES
+1. Interfaces coincidentes causavam refração duplicada e inconsistência
+   no volume do Cycles. A solução usa um shader por volume fechado e
+   uma sobreposição microscópica controlada na parede interna.
+2. Absorção forte demais deixava a borda verde e o fundo opaco. Foram
+   comparadas garrafas vazias e cheias e diferentes densidades.
+3. Painéis laterais produziam faixas retangulares visíveis através do
+   vidro. A visibilidade dos painéis de controle foi ajustada e os
+   difusores receberam transição gradual. A cena foi testada com fontes
+   isoladas antes de gerar os renders finais.
+4. O rótulo ficava deslocado na câmera de três quartos. A camada dedicada
+   usa a orientação vinculada e mantém as margens laterais equilibradas.
+5. Avisos do addon JewelCraft podem aparecer ao encerrar o Blender em
+   segundo plano por ausência de funções gráficas. Confira o código de
+   saída e os arquivos produzidos. Use --python-exit-code 1.
+
+VERIFICAÇÃO E PRÓXIMOS PASSOS
+references/photorealistic_validation.json registra dimensões, volume,
+folga, UV, mapas empacotados e integridade das malhas. As quatro malhas
+ópticas têm zero arestas não manifold e orientação consistente.
+Os renders e diagnósticos foram inspecionados visualmente. A iluminação
+foi refinada após os testes. Para a próxima etapa, preserve a cena 004
+e salve uma nova versão antes de alterar materiais ou enquadramentos.
+Uma evolução útil é testar novos rótulos de clientes e novos ambientes
+de campanha. Faça uma prévia antes de renderizar em resolução final.
+
+REFERÊNCIAS FOTOGRÁFICAS
+As quatro fotografias enviadas pelo usuário orientaram a centralização,
+o fundo claro e a leitura das bordas. Elas não são redistribuídas aqui.
+Também foram consultados exemplos e técnicas de fotografia de produto
+e de embalagens comerciais.
+https://www.inlet.it/en/2026/07/13/how-to-photograph-wine-bottles-commercial/
+https://www.masterproductphotography.com/photographing-wine-bottles/
+https://chateau-margaux.com/en/vins/grand-vin-du-chateau-margaux
+https://www.g3enterprises.com/products/containers/glass-bottles/tapered-bordeaux-glass-wine-bottle-mold-4855
+
+RECONSTRUÇÃO
+Para trabalhar normalmente, abra a cena 004 já pronta. Os scripts de
+construção são históricos e modificam arquivos. Execute-os apenas em
+uma cópia do projeto. A sequência está registrada em README.md.

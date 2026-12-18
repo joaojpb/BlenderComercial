@@ -1,0 +1,127 @@
+# WineCommercialStudio
+
+Base procedural de uma garrafa Bordeaux para produção comercial. A cena contém vidro, vinho, rolha, cápsula e dois rótulos brancos com UV. Há uma câmera ortográfica e três luzes de área para inspeção. Nenhum cenário, animação ou simulação foi criado.
+
+## Arquivos
+
+- `scenes/001_base_wine_bottle.blend` — cena principal.
+- `scripts/create_bottle.py` — geração procedural. Execute em uma sessão nova, pois remove todos os objetos do arquivo carregado.
+- `scripts/validate_scene.py` — validação e render local de prévia.
+- `renders/001_preview.png` — prévia renderizada com Cycles.
+- `references/validation.json` — medidas e resultados da validação.
+- `assets/` — pastas para garrafas, rótulos, texturas, materiais e ambientes.
+
+## Ambiente verificado
+
+O Windows possui Blender 5.1.2 e 4.5.4 LTS. A cena foi criada e testada no 5.1.2. O executável está em `C:\Program Files\Blender Foundation\Blender 5.1\blender.exe`. O Python integrado é 3.13.9. O sistema já possuía Python 3.14.6 e uv 0.12.17.
+
+O addon do [MCP for Blender](https://github.com/ahujasid/mcp-for-blender) foi atualizado para a versão 2.9, protocolo 22, no perfil do Blender 5.1. A cópia anterior foi preservada em `work/blender_mcp.previous.py`, fora desta pasta. O registro `blender` já existia no Codex e foi mantido. O servidor usa uvx e o pacote `mcp-for-blender`. O addon inicia automaticamente em localhost:9876. A telemetria e os serviços externos permanecem desativados.
+
+O Cycles reconheceu a RTX 3060 de 12 GB com OptiX habilitado. O driver informado pelo nvidia-smi foi 621.01. A cena está configurada para GPU. Em máquinas sem GPU compatível, altere o dispositivo do Cycles para CPU.
+
+## Linha de comando
+
+No PowerShell, a partir desta pasta, use os comandos abaixo. A geração substitui o arquivo de cena gerado anteriormente.
+
+```powershell
+$blender = 'C:\Program Files\Blender Foundation\Blender 5.1\blender.exe'
+& $blender --background --python-exit-code 1 --python .\scripts\create_bottle.py
+& $blender --background .\scenes\001_base_wine_bottle.blend --python-exit-code 1 --python .\scripts\validate_scene.py
+```
+
+A validação grava a prévia e o relatório. O processo em segundo plano pode emitir um aviso de desligamento do addon JewelCraft sobre funções de desenho da GPU. Na execução verificada, o processo terminou com código 0 e o render foi salvo.
+
+## Conexão ao vivo
+
+Abra o Blender 5.1 com o addon habilitado. O MCP permite consultar a cena e executar Python. Se a conexão não voltar após a inicialização, abra a barra lateral com N na viewport, entre em MCP for Blender e selecione Connect to MCP server. Confira o registro com `codex mcp list`. Alterações futuras na configuração do Codex podem exigir encerramento completo e nova abertura do aplicativo.
+
+## Rótulos
+
+As faces dos rótulos usam `LabelUV` com a imagem inteira em coordenadas 0–1. Para aplicar um original, crie um material independente para cada rótulo, carregue o arquivo fornecido em um nó Image Texture e conecte Color a Base Color do Principled BSDF. Use o UV ativo e preserve a proporção do arquivo ao ajustar as dimensões do rótulo. Não reconstrua textos ou logotipos por geração. Os rótulos atuais são brancos e compartilham um material neutro.
+
+## Validação realizada
+
+A conexão MCP foi testada com consulta, criação, alteração e exclusão de um objeto temporário e material. O script foi executado pelo MCP. A cena foi salva, reaberta após reiniciar o Blender e consultada novamente. A viewport e a prévia renderizada foram inspecionadas. O vidro mede 300 × 75 mm e toca Z=0. O volume nominal calculado do líquido é 750 mL. As malhas fechadas de vidro, vinho, rolha e cápsula têm zero arestas não manifold. Os rótulos são superfícies UV com modificador de espessura.
+
+## Versão 002 — Cavallo
+
+`scenes/002_premium_wine_bottle.blend` preserva a cena 001 e a malha original do vidro. O rótulo frontal usa papel marfim procedural, tinta fosca e um shader metálico de ouro com máscaras independentes. O contrarrótulo permanece em branco. O líquido tem menisco, 15 mm de espaço até a rolha e volume medido de 746,58 mL. O volume nominal da embalagem continua sendo 750 mL. A diferença de 3,42 mL decorre do nível escolhido para manter o espaço de ar.
+
+As artes vetoriais e máscaras estão em `assets/labels/`, com PNGs de 3072 × 3215 px. Os três renders locais estão em `renders/002_01_front.png`, `renders/002_02_label.png` e `renders/002_03_foil_side.png`. O terceiro enquadramento usa uma posição lateral alternativa da softbox, aplicada pelo script de render. Os renders foram inspecionados e a iluminação foi ajustada para recuperar a legibilidade.
+
+### Substituição por arte de cliente
+
+No material `Cavallo | paper, ink and gold foil`, substitua a imagem do nó `Client artwork / viewport preview` pelo original do cliente. Para usar a imagem colorida diretamente, ajuste `Client artwork mode (0 = foil, 1 = original)` para 1. O papel mantém sua normal procedural. Para hot stamping, mantenha o modo 0 e substitua as imagens dos nós de máscaras de tinta, ouro e relevo por máscaras alinhadas ao mesmo UV. Use Non-Color para as máscaras e sRGB para a arte. Empacote as novas imagens no arquivo Blender se desejar transportá-lo.
+
+### Reprodução e validação
+
+O script `scripts/generate_label.py` requer fontTools e resvg-py e usa Garamond instalado no Windows. A arte SVG contém letras convertidas em curvas. A partir de uma cópia da cena 001, execute `build_premium.py`, depois `polish_premium.py` e `enable_reusable_materials.py` em sequência. Cada script salva a versão 002. Os scripts de atualização verificam a versão de entrada. Preserve cópias antes de executar novamente.
+
+```powershell
+& $blender --background --factory-startup .\scenes\002_premium_wine_bottle.blend --python-exit-code 1 --python .\scripts\render_premium_validation.py
+& $blender --background --factory-startup .\scenes\002_premium_wine_bottle.blend --python-exit-code 1 --python .\scripts\validate_premium.py
+```
+
+O relatório `references/premium_validation.json` confirma os vértices do vidro idênticos aos da versão 001, ausência de cruzamentos de superfícies entre vidro e componentes, líquido fechado e UV ativo. O render usa Cycles com OptiX na RTX 3060.
+
+## Versão 003 — Estúdio profissional
+
+A cena `scenes/003_professional_studio.blend` mantém as versões anteriores. A garrafa e seu controlador ficam em `ASSET | Bordeaux 750`. O controlador tem pivô na base e reúne vidro, líquido, rolha, cápsula e rótulos. A coleção e o controlador estão registrados como assets, com prévias personalizadas.
+
+O estúdio possui coleções de câmeras, luzes, painéis e ciclorama. Os difusores usam transmissão e espalhamento com bordas graduais. As luzes do rótulo têm vinculação de receptores. A cápsula foi encurtada na parte inferior para expor a linha do líquido. Os materiais ópticos usam grupos editáveis para IOR, absorção e rugosidade. As imagens do rótulo estão empacotadas.
+
+- `CAM_Hero_Product` usa 95 mm e enquadra a garrafa completa.
+- `CAM_Macro_Label` usa 110 mm e f/96 para manter a arte em foco.
+- `renders/003_hero_product.png` e `renders/003_macro_label.png` são renders de 2400 × 3000.
+- Cycles usa GPU OptiX, 192 amostras máximas, amostragem adaptativa e OpenImageDenoise em qualidade alta.
+
+### Render e reprodução
+
+```powershell
+& $blender --background --factory-startup .\scenes\003_professional_studio.blend --python-exit-code 1 --python .\scripts\render_studio.py -- --preview
+& $blender --background --factory-startup .\scenes\003_professional_studio.blend --python-exit-code 1 --python .\scripts\render_studio.py -- --final
+```
+
+As prévias vão para `work/studio_previews`, fora da pasta do projeto. Use `--view hero` ou `--view macro` para uma câmera. Os scripts de construção e refinamento estão em `scripts/`. Para reconstruir a partir de 002, execute em sequência `build_professional_studio.py`, `refine_studio_backlight.py`, `refine_studio_reflections.py`, `refine_studio_finish.py` e `finalize_studio.py`. Faça isso em uma cópia do projeto para preservar os arquivos existentes.
+
+## Versão 004 — Fundo branco e enquadramento centralizado
+
+A cena `scenes/004_reference_studio.blend` mantém a garrafa e o rótulo CAVALLO. O estúdio usa fundo branco e dois painéis com bordas graduais. A câmera frontal centraliza a garrafa, e a câmera de detalhe centraliza o rótulo com bordas de vidro simétricas.
+
+- `CAM_Reference_Product` produz a vista completa em 1440 × 3200.
+- `CAM_Reference_Label` produz o detalhe em 2400 × 3000.
+- Os renders estão em `renders/004_reference_product.png` e `renders/004_reference_label.png`.
+
+Para renderizar novamente com OptiX, execute a partir da pasta do projeto
+
+```powershell
+& $blender --background --factory-startup .\scenes\004_reference_studio.blend --python-exit-code 1 --python .\scripts\render_reference_studio.py -- --final --optix
+```
+
+Sem `--optix`, o script usa CPU com quatro threads. Sem `--final`, gera prévias em `work/reference_previews`.
+
+## Fase 04 — Fotografia de produto
+
+Abra `scenes/004_photorealistic_bottle.blend`. O arquivo contém as câmeras
+`CAM_Photo_Front`, `CAM_Photo_ThreeQuarter` e `CAM_Photo_Macro`.
+O script de render alterna as camadas de vista para centralizar o rótulo.
+Consulte [HANDOFF.txt](HANDOFF.txt) para os detalhes da passagem de projeto.
+
+```powershell
+& $blender -b .\scenes\004_photorealistic_bottle.blend --python-exit-code 1 -P .\scripts\render_photorealistic.py -- --final
+& $blender -b .\scenes\004_photorealistic_bottle.blend --python-exit-code 1 -P .\scripts\validate_photorealistic.py
+```
+
+Para reconstrução em uma cópia do projeto, parta de
+`004_reference_studio.blend` e execute os scripts em sequência
+`build_photorealistic.py`, `refine_photographic_lighting.py`,
+`refine_photographic_assembly.py`, `unify_optical_volumes.py`,
+`balance_photographic_materials.py`, `finish_photographic_studio.py`,
+`refine_capsule_and_ruby.py`, `finalize_photographic_scene.py` e
+`refine_final_photography.py`. Os scripts salvam a versão fotográfica.
+# Continuidade da Fase 04
+
+Leia [HANDOFF.txt](HANDOFF.txt) para o estado atual, problemas resolvidos,
+referências, comandos e instruções para continuar em outro computador.
+A cena principal é `scenes/004_photorealistic_bottle.blend`.
+

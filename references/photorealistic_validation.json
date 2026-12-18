@@ -1,0 +1,45 @@
+{
+  "scene": "scenes/004_photorealistic_bottle.blend",
+  "meshes": {
+    "Bottle_Glass": {
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "signed_volume_mL": 186.7888
+    },
+    "Bottle_Wine": {
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "signed_volume_mL": 750.0
+    },
+    "Bottle_Cork": {
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "signed_volume_mL": 6.5014
+    },
+    "Bottle_Capsule": {
+      "non_manifold_edges": 0,
+      "inconsistent_edges": 0,
+      "signed_volume_mL": 0.5273
+    }
+  },
+  "glass_dimensions_mm": [
+    75.0,
+    75.0,
+    300.0
+  ],
+  "wine_to_cork_gap_mm": 14.55,
+  "label_uv": [
+    "LabelUV"
+  ],
+  "label_images_packed": {
+    "Cavallo_Artwork.png.001": true,
+    "Cavallo_EmbossMask.png.001": true,
+    "Cavallo_FoilMask.png.001": true,
+    "Cavallo_InkMask.png.001": true
+  },
+  "view_layers": [
+    "Front and macro",
+    "Three-quarter"
+  ],
+  "optical_note": "The closed wine absorption volume overlaps the glass by 8 micrometres to prevent an artificial air gap. Interface IOR is selected in the glass shader."
+}

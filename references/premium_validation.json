@@ -1,0 +1,20 @@
+{
+  "glass_vertices_unchanged": true,
+  "glass_surface_intersections": {
+    "Bottle_Wine": 0,
+    "Bottle_Cork": 0,
+    "Bottle_Capsule": 0,
+    "Bottle_Label": 0,
+    "Bottle_BackLabel": 0
+  },
+  "wine_volume_ml": 746.58,
+  "wine_nonmanifold_edges": 0,
+  "air_gap_mm": 15.0,
+  "label_uv": "LabelUV",
+  "packed_images": [
+    "Cavallo_Artwork.png.001",
+    "Cavallo_EmbossMask.png.001",
+    "Cavallo_FoilMask.png.001",
+    "Cavallo_InkMask.png.001"
+  ]
+}
