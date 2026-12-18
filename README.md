@@ -1,3 +1,29 @@
+# Cena 009 — Reflexos e detalhes da base
+
+As prévias usam 480 × 720 e 16 amostras. Os renders finais usam
+2400 × 3600 e 128 amostras com redução de ruído.
+
+Abra scenes/009_bordeaux_reflections.blend. O render está em
+renders/009_bordeaux_reflections.png. O rótulo foi orientado para a câmera
+de produto e todas as câmeras usam 100 mm, com enquadramento compensado.
+
+Os pequenos relevos da base são uma interpretação visual do acabamento
+conhecido como stippling. Foram modelados 36 pontos em 12 grupos de três,
+com relevo de 0,14 mm. O padrão pode ser ajustado quando houver uma foto
+mais próxima da base. Pontos de identificação do molde também podem formar
+códigos distintos. A referência técnica está em
+https://www.berlinpackaging.com/insights/packaging-resources/glass-containers-faqs
+
+A parede branca e o papel vegetal permanecem editáveis. O controle dos
+caminhos de luz reduz imagens repetidas dessas superfícies. Testes com cada
+superfície desligada confirmaram a contribuição predominante de cada lado.
+O mundo continua branco para a câmera, com contribuição ambiente zerada.
+
+Para reconstruir a partir da 008, execute scripts/build_bordeaux_009.py
+no Blender em segundo plano e passe um caminho de cena novo após --.
+scripts/render_bordeaux_009.py recebe o caminho do render após --.
+Com --test, gera uma prévia e duas imagens de comparação.
+
 # Cena 008 — Ombro arredondado e cápsula longa
 
 Abra scenes/008_bordeaux_rounded_studio.blend. A cena parte da 007 com

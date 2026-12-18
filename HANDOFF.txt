@@ -1,3 +1,22 @@
+CONTINUIDADE ATUAL — CENA 009
+
+Use 480 × 720 e 16 amostras nas prévias. Os renders finais usam
+2400 × 3600 e 128 amostras com redução de ruído.
+
+Abra scenes/009_bordeaux_reflections.blend. A câmera de produto é
+CAM_006_Product. Todas as câmeras usam 100 mm.
+Render em renders/009_bordeaux_reflections.png.
+
+O rótulo foi centralizado na direção da câmera. A base tem 36 relevos
+discretos de vidro, distribuídos em 12 grupos de três. O padrão é estimado.
+Os reflexos usam a parede branca e o papel vegetal. O material do estúdio
+filtra caminhos repetidos, e a luz do softbox está vinculada aos receptores.
+O fundo branco é visível para a câmera. Os ajustes da 008 foram preservados.
+
+Scripts de construção e render em scripts/build_bordeaux_009.py e
+scripts/render_bordeaux_009.py. Passe caminhos novos após --.
+O modo --test do render gera comparações sem parede e sem papel.
+
 CONTINUIDADE ATUAL — CENA 008
 
 Abra scenes/008_bordeaux_rounded_studio.blend. A iluminação vem da cena

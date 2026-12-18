@@ -1,3 +1,16 @@
+# Continuidade atual — cena 009
+
+- Use prévias de 480 × 720 e 16 amostras para inspeção. Para renders finais,
+  use 2400 × 3600 e 128 amostras com redução de ruído.
+
+- Cena principal scenes/009_bordeaux_reflections.blend.
+- Câmeras de 100 mm. Rótulo orientado para a câmera de produto.
+- Parede branca à esquerda e papel vegetal com softbox à direita.
+- Relevos da base modelados em 12 grupos de três pontos.
+- Render renders/009_bordeaux_reflections.png.
+- Scripts scripts/build_bordeaux_009.py e scripts/render_bordeaux_009.py.
+- Preserve versões anteriores e use novos caminhos ao reconstruir.
+
 # Continuidade atual — cena 008
 
 - Cena principal scenes/008_bordeaux_rounded_studio.blend.
