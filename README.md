@@ -1,3 +1,18 @@
+# Cena 018 — Hot stamping metálico
+
+Abra scenes/018_bordeaux_hot_stamping.blend. O material dourado tem
+metallic 1, rugosidade de 0,09–0,17 e micro-ondulações próprias da
+folha prensada. Um mapa de altura suavizado a partir da máscara
+original da folha cria o relevo discreto de suas bordas e fica
+empacotado no arquivo Blender.
+
+O rebatedor curvo exclusivo do rótulo ganhou uma gradação de
+intensidade que produz reflexos metálicos variados e mantém o
+dourado legível. O material de papel vem da cena 017.
+Render final em renders/018_bordeaux_hot_stamping.png e detalhe
+em renders/018_label_detail.png.
+O script scripts/hot_stamping_018.py reconstrói a revisão a partir da 017.
+
 # Cena 017 — Textura do papel e hot stamping independente
 
 Abra scenes/017_bordeaux_paper.blend. O papel marfim recebeu uma

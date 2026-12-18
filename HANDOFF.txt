@@ -1,3 +1,15 @@
+CONTINUIDADE ATUAL — CENA 018
+
+Abra scenes/018_bordeaux_hot_stamping.blend. O dourado usa uma folha
+metálica polida, ondulações discretas e mapa de altura suavizado
+gerado da máscara original. Seu material é independente do papel.
+O rebatedor curvo exclusivo do rótulo usa emissão graduada para
+criar variações realistas de brilho na folha.
+
+Render final em renders/018_bordeaux_hot_stamping.png.
+Detalhe em renders/018_label_detail.png.
+Script scripts/hot_stamping_018.py.
+
 CONTINUIDADE ATUAL — CENA 017
 
 Abra scenes/017_bordeaux_paper.blend. A textura procedural do papel

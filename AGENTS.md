@@ -1,3 +1,13 @@
+# Continuidade atual — cena 018
+
+- Cena principal scenes/018_bordeaux_hot_stamping.blend.
+- Hot stamping metálico polido, rugosidade 0,09–0,17.
+- Relevo de borda gerado a partir da máscara de folha e empacotado.
+- Rebatedor curvo com intensidade graduada, exclusivo do rótulo.
+- Render renders/018_bordeaux_hot_stamping.png e detalhe 018_label_detail.png.
+- Script scripts/hot_stamping_018.py.
+- Prévias 480 × 720 e 16 amostras. Finais 2400 × 3600 e 128 amostras.
+
 # Continuidade atual — cena 017
 
 - Cena principal scenes/017_bordeaux_paper.blend.
