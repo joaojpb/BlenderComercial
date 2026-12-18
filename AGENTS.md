@@ -1,3 +1,20 @@
+# Continuidade atual — revisão 005
+
+- Abra `scenes/005_dark_glass_no_floor.blend` para testes manuais de luz.
+- Preserve 004 e versões anteriores. Salve cada novo estudo em outra cena.
+- A revisão desativa chão e ciclorama; o mundo branco afeta apenas a câmera.
+  A absorção do vidro e as bandeiras pretas são ajustáveis.
+- As fontes de malha `Key | broad lateral`, `Rim | narrow strip` e
+  `Back | diffused transmission` usam nós Emission para intensidade.
+- O script de reprodução está em `scripts/revise_dark_glass_no_floor.py`.
+- A máquina usada nesta revisão tem Blender 5.2.1 e NVIDIA T1000 4 GiB.
+  Verifique o hardware local ao mudar de computador. Consulte o README.
+- Preserve a arte original dos rótulos e valide a prévia após mudanças.
+
+As notas históricas seguem abaixo.
+
+---
+
 # WineCommercialStudio
 
 ## Ambiente

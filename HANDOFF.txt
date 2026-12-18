@@ -1,3 +1,24 @@
+CONTINUIDADE ATUAL — REVISÃO 005
+
+Abra scenes/005_dark_glass_no_floor.blend. A cena 004 foi preservada.
+O estudo deixa a garrafa suspensa sobre fundo branco exclusivo da câmera,
+sem chão ou ciclorama no render. O ambiente dos demais raios é escuro.
+O vidro tem absorção ajustada e há bandeiras pretas para os reflexos.
+O render renders/005_dark_glass_no_floor.png registra a prova.
+
+Para testar luzes manualmente, ajuste os materiais Emission das malhas
+Key | broad lateral, Rim | narrow strip e Back | diffused transmission.
+As bandeiras estão em Optics study | black flags. Use CAM_Photo_Front.
+Salve novos testes em outro arquivo. A referência fotográfica recebida
+orientou o contraste e os reflexos; sua imagem não foi redistribuída.
+
+No outro computador, clone ou atualize o repositório, abra a cena 005 e
+configure o dispositivo Cycles disponível. O README inclui comandos e
+o procedimento de reprodução. O addon MCP e os drivers são locais.
+
+HISTÓRICO DA FASE 04
+===================
+
 WINE COMMERCIAL STUDIO — CONTINUIDADE DO PROJETO
 Atualizado em 17/12/2026
 

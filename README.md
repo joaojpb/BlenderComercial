@@ -1,3 +1,36 @@
+# Revisão 005 — Vidro escuro sem chão
+
+Abra `scenes/005_dark_glass_no_floor.blend` para continuar os testes de luz.
+A revisão preserva a garrafa e o rótulo CAVALLO da 004. O chão e o ciclorama
+estão desativados. O fundo branco é visível aos raios da câmera; os demais
+raios recebem um ambiente neutro de baixa intensidade. É uma configuração
+de estudo óptico, com absorção do vidro e bandeiras pretas ajustáveis.
+O resultado está em `renders/005_dark_glass_no_floor.png`.
+
+Para testar manualmente, ajuste as fontes na coleção do estúdio, em especial
+`Key | broad lateral`, `Rim | narrow strip` e `Back | diffused transmission`.
+As fontes de malha usam a intensidade do nó Emission no material. As bandeiras
+ficam na coleção `Optics study | black flags`. Para inspeção, use a câmera
+`CAM_Photo_Front` e Cycles. Salve novos testes em outra versão.
+
+O script `scripts/revise_dark_glass_no_floor.py` reproduz a revisão a partir
+da 004. Ele exige OptiX e recusa sobrescrever a cena de destino. Exemplo
+PowerShell na raiz do projeto, usando caminhos novos
+
+```powershell
+$blender = 'C:\Program Files\Blender Foundation\Blender 5.2\blender.exe'
+& $blender -b .\scenes\004_photorealistic_bottle.blend --python-exit-code 1 -P .\scriptsevise_dark_glass_no_floor.py -- .\scenes\005_teste.blend .\renders\005_teste.png
+```
+
+Em outro computador, ajuste o caminho do Blender. Para renderizar a cena
+005, habilite a GPU disponível em Preferences > System e selecione GPU
+Compute em Cycles. Sem OptiX, selecione CPU nas propriedades da cena.
+O MCP e os drivers são configurações locais de cada computador.
+
+O histórico anterior permanece abaixo.
+
+---
+
 # WineCommercialStudio
 
 Base procedural de uma garrafa Bordeaux para produção comercial. A cena contém vidro, vinho, rolha, cápsula e dois rótulos brancos com UV. Há uma câmera ortográfica e três luzes de área para inspeção. Nenhum cenário, animação ou simulação foi criado.
