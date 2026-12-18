@@ -1,3 +1,15 @@
+CONTINUIDADE ATUAL — CENA 016
+
+Abra scenes/016_bordeaux_label.blend. A nova coleção STUDIO 016 | label
+tem rebatedor curvado inclinado, simulado como emissão neutra de 0,40,
+e iluminação rasante de 0,10 W. As duas fontes são ligadas exclusivamente
+ao rótulo. O controle dos caminhos de reflexão depende da posição e das
+dimensões do rótulo, e foi calibrado para a câmera de produto de 100 mm.
+
+Prova em renders/016_bordeaux_label_preview.png e final em
+renders/016_bordeaux_label.png (2400 × 3600/128).
+O script scripts/build_label_016.py reproduz a montagem.
+
 CONTINUIDADE ATUAL — CENA 015
 
 Abra scenes/015_bordeaux_capsule_bead.blend. As sombras circulares

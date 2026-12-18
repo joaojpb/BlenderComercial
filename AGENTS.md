@@ -1,3 +1,16 @@
+# Continuidade atual — cena 016
+
+- Cena principal scenes/016_bordeaux_label.blend.
+- Rebatedor curvado inclinado e preenchimento rasante da coleção
+  STUDIO 016 | label, vinculados exclusivamente a Bottle_Label.
+- Ajuste de raios de reflexão no rebatedor e nas superfícies do estúdio,
+  calibrado para o rótulo e a câmera atuais.
+- Preserve as iluminações aprovadas de vidro e cápsula.
+- Prova renders/016_bordeaux_label_preview.png e final
+  renders/016_bordeaux_label.png.
+- Script scripts/build_label_016.py.
+- Prévias 480 × 720/16 amostras. Final 2400 × 3600/128 amostras.
+
 # Continuidade atual — cena 015
 
 - Cena principal scenes/015_bordeaux_capsule_bead.blend.

@@ -1,3 +1,24 @@
+# Cena 016 — Iluminação exclusiva do rótulo
+
+Abra scenes/016_bordeaux_label.blend. A coleção STUDIO 016 | label
+contém um rebatedor curvado inclinado e uma luz de preenchimento rasante.
+O rebatedor é simulado como uma superfície emissiva neutra com intensidade
+0,40. Sua geometria é editável em wireframe na viewport. O preenchimento
+inferior tem 0,10 W e permite estudar a textura do papel.
+
+Ambas as fontes usam Light Linking exclusivamente para Bottle_Label.
+Os materiais dos rebatedores do estúdio controlam os caminhos de reflexão
+que chegam do rótulo, de modo que o brilho dourado seja produzido pelo
+novo rebatedor com visibilidade difusa desativada para evitar marcas
+nos reflexos do vidro. O controle
+usa a posição e as dimensões atuais do rótulo e deve ser recalibrado se
+for alterada a sua posição. A lâmpada lateral conserva os demais receptores.
+
+A prova está em renders/016_bordeaux_label_preview.png. O render final
+em renders/016_bordeaux_label.png usa 2400 × 3600 e 128 amostras.
+Use scripts/render_bordeaux_011.py com --test para prévias rápidas.
+scripts/build_label_016.py reconstrói a montagem a partir da cena 015.
+
 # Cena 015 — Sombra do relevo à direita da cápsula
 
 Abra scenes/015_bordeaux_capsule_bead.blend. O material da cápsula
