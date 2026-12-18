@@ -1,3 +1,13 @@
+# Continuidade atual — cena 015
+
+- Cena principal scenes/015_bordeaux_capsule_bead.blend.
+- Compensação tonal localizada nas faixas do bocal voltadas ao softbox,
+  orientada pela câmera de produto.
+- Textura e geometria da cápsula vindas da 014.
+- Render final renders/015_bordeaux_capsule_bead.png.
+- Script scripts/refine_bead_015.py.
+- Prévias 480 × 720 e 16 amostras. Finais 2400 × 3600 e 128 amostras.
+
 # Continuidade atual — cena 014
 
 - Cena principal scenes/014_bordeaux_capsule_texture.blend.

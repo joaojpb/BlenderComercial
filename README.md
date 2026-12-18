@@ -1,3 +1,16 @@
+# Cena 015 — Sombra do relevo à direita da cápsula
+
+Abra scenes/015_bordeaux_capsule_bead.blend. O material da cápsula
+recebeu uma compensação tonal direcional nas duas faixas circulares
+do bocal, com transição suave do centro para o lado do softbox.
+O ajuste reforça a leitura do relevo sobre o brilho da direita.
+A compensação está orientada para a câmera de produto da cena,
+portanto pode ser reajustada caso a direção de fotografia mude.
+
+Render em renders/015_bordeaux_capsule_bead.png e detalhe em
+renders/015_capsule_detail.png. O script scripts/refine_bead_015.py
+reconstrói o ajuste a partir da cena 014.
+
 # Cena 014 — Cápsula polilaminada com relevo do bocal
 
 Abra scenes/014_bordeaux_capsule_texture.blend. A cápsula bordô adota
