@@ -1,3 +1,13 @@
+# Continuidade atual — cena 008
+
+- Cena principal scenes/008_bordeaux_rounded_studio.blend.
+- A 007 inclui os ajustes manuais de iluminação do usuário.
+- Perfil refinado pela foto IMG_4550, com proporções visuais aproximadas.
+- Cotas mantidas em 302 mm e 75,4 mm; vinho validado em ~749,92 mL.
+- Render renders/008_bordeaux_studio.png.
+- Scripts scripts/rebuild_bottle_008.py e scripts/validate_bottle_008.py.
+- Preserve as cenas anteriores e use caminhos de saída novos.
+
 # Continuidade atual — perfil 007
 
 - Cena principal scenes/007_bordeaux_302mm_studio.blend.

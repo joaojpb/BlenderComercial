@@ -1,3 +1,17 @@
+# Cena 008 — Ombro arredondado e cápsula longa
+
+Abra scenes/008_bordeaux_rounded_studio.blend. A cena parte da 007 com
+os ajustes manuais de iluminação preservados. O perfil foi refinado a partir
+das proporções da foto IMG_4550, com ombro mais arredondado, pescoço levemente
+cônico e cápsula mais longa. A foto é uma referência visual, sem cotas próprias.
+As dimensões de referência de 302 mm e 75,4 mm foram mantidas.
+O volume validado da malha de vinho é aproximadamente 749,92 mL.
+
+O render está em renders/008_bordeaux_studio.png. Os scripts
+scripts/rebuild_bottle_008.py e scripts/validate_bottle_008.py permitem
+reconstruir a partir da 007 e validar/renderizar. Passe caminhos de saída
+após -- e use um arquivo de cena novo. A arte e o UV dos rótulos foram mantidos.
+
 # Cena 007 — Perfil Bordeaux de 302 mm
 
 Abra scenes/007_bordeaux_302mm_studio.blend. O estúdio da 006 permanece

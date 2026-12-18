@@ -1,3 +1,14 @@
+CONTINUIDADE ATUAL — CENA 008
+
+Abra scenes/008_bordeaux_rounded_studio.blend. A iluminação vem da cena
+007 com os ajustes manuais do usuário. O ombro e o pescoço foram refinados
+com base na foto IMG_4550. As proporções da foto são aproximadas.
+Altura 302 mm, diâmetro máximo 75,4 mm, vinho ~749,92 mL.
+Render em renders/008_bordeaux_studio.png.
+Use CAM_006_Product para a foto. Scripts de reconstrução e validação
+em scripts/rebuild_bottle_008.py e scripts/validate_bottle_008.py.
+Preserve as cenas anteriores ao fazer novos testes.
+
 CONTINUIDADE ATUAL — CENA 007
 
 Abra scenes/007_bordeaux_302mm_studio.blend. A geometria da garrafa
