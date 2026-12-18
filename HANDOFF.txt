@@ -1,3 +1,14 @@
+CONTINUIDADE ATUAL — CENA 014
+
+Abra scenes/014_bordeaux_capsule_texture.blend. A cápsula foi refinada
+com acabamento polilaminado acetinado, microtextura do verniz e dois
+relevos suaves em torno do bocal. A luz elevada foi posicionada à direita
+para ressaltar o relevo. A fonte frontal permanece em 0,17 W e a elevada
+usa 0,65 W, ambas vinculadas exclusivamente à cápsula.
+
+Render final em renders/014_bordeaux_capsule_texture.png.
+Script scripts/refine_capsule_014.py.
+
 CONTINUIDADE ATUAL — CENA 013
 
 Abra scenes/013_bordeaux_capsule_fade.blend. A transição dos reflexos

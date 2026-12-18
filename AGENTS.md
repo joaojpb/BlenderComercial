@@ -1,3 +1,13 @@
+# Continuidade atual — cena 014
+
+- Cena principal scenes/014_bordeaux_capsule_texture.blend.
+- Cápsula polilaminada acetinada com microtextura e relevos no bocal.
+- Preenchimento frontal 0,17 W e luz elevada lateral 0,65 W.
+- Ambas com Light Linking exclusivo da cápsula.
+- Render renders/014_bordeaux_capsule_texture.png.
+- Script scripts/refine_capsule_014.py.
+- Prévias 480 × 720 e 16 amostras. Finais 2400 × 3600 e 128 amostras.
+
 # Continuidade atual — cena 013
 
 - Cena principal scenes/013_bordeaux_capsule_fade.blend.

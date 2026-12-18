@@ -1,3 +1,25 @@
+# Cena 014 — Cápsula polilaminada com relevo do bocal
+
+Abra scenes/014_bordeaux_capsule_texture.blend. A cápsula bordô adota
+o acabamento acetinado de um polilaminado alumínio/polietileno/alumínio,
+material utilizado em cápsulas aplicadas por rolagem. A microtextura
+procedural representa o verniz e pequenas marcas de conformação.
+A geometria recebeu dois relevos circulares suaves em torno do bocal.
+O material também tem uma variação discreta de rugosidade e tonalidade
+nas dobras, para destacar o relevo na iluminação frontal.
+
+A luz elevada da cápsula foi reposicionada à direita, com 0,65 W, para
+marcar os brilhos horizontais do acabamento. O preenchimento frontal
+continua em 0,17 W. Ambas usam Light Linking exclusivo da cápsula.
+
+Referência de material e processo de rolagem:
+https://lantoscapsule.com/polylaminated-capsules/
+https://www.ekamglobal.com.au/capsules
+
+Render em renders/014_bordeaux_capsule_texture.png. O script
+scripts/refine_capsule_014.py aplica a revisão à cena 013.
+Use scripts/render_bordeaux_011.py para renderizar.
+
 # Cena 013 — Transição suave na cápsula
 
 Abra scenes/013_bordeaux_capsule_fade.blend. O reflexo na cápsula
