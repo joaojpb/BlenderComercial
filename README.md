@@ -1,3 +1,23 @@
+# Cena 010 — Reflexo na base
+
+Abra scenes/010_bordeaux_heel.blend. A cena preserva as posições manuais
+do papel e das câmeras. A caixa e a face física do softbox ficam ocultas
+na viewport e no render. A lâmpada de área continua ativa.
+
+Os testes mostraram que o risco forte da base direita desaparece quando
+o papel deixa de ser visível a raios de transmissão. A visibilidade
+glossy permanece ativa para manter a faixa refletida. A curvatura do
+vidro ainda produz uma transição natural junto à base.
+
+O render final está em renders/010_bordeaux_heel.png. O script
+scripts/fix_reflections_010.py aplica a correção a uma cena manualmente
+ajustada. scripts/render_bordeaux_010.py recebe o caminho de saída após --.
+Use --test para prévias de 480 × 720 e 16 amostras. O padrão final usa
+2400 × 3600 e 128 amostras. O script scripts/compare_paper_010.py gera
+comparações recortadas com a transmissão do papel ligada e desligada.
+Os recortes estão em renders/010_transmission_on.png e
+renders/010_transmission_off.png.
+
 # Cena 009 — Reflexos e detalhes da base
 
 As prévias usam 480 × 720 e 16 amostras. Os renders finais usam

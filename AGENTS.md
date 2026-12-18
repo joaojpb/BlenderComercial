@@ -1,3 +1,14 @@
+# Continuidade atual — cena 010
+
+- Cena principal scenes/010_bordeaux_heel.blend.
+- Preserve os ajustes manuais do papel e das câmeras.
+- Caixa e face do softbox ocultas no render e na viewport. Lâmpada ativa.
+- Papel com visibilidade glossy ativa e transmissão desativada.
+- Render final renders/010_bordeaux_heel.png.
+- Prévia 480 × 720, 16 amostras. Final 2400 × 3600, 128 amostras.
+- Scripts em scripts/fix_reflections_010.py, render_bordeaux_010.py e
+  compare_paper_010.py.
+
 # Continuidade atual — cena 009
 
 - Use prévias de 480 × 720 e 16 amostras para inspeção. Para renders finais,

@@ -1,3 +1,18 @@
+CONTINUIDADE ATUAL — CENA 010
+
+Abra scenes/010_bordeaux_heel.blend. As posições manuais do usuário
+foram preservadas. A caixa e a face do softbox estão ocultas na viewport
+e no render. A lâmpada de área permanece ativa.
+
+O risco forte no fundo direito vinha da imagem do papel em caminhos de
+transmissão pelo vidro. Desativar essa visibilidade no papel reduziu
+o risco nos testes. A reflexão glossy do papel permanece ativa.
+O vidro conserva sua geometria original.
+
+Render em renders/010_bordeaux_heel.png. Use prévias de 480 × 720 e
+16 amostras para testes. Finais em 2400 × 3600 e 128 amostras.
+Os scripts de correção, render e comparação estão em scripts/.
+
 CONTINUIDADE ATUAL — CENA 009
 
 Use 480 × 720 e 16 amostras nas prévias. Os renders finais usam
