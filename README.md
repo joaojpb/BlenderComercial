@@ -1,3 +1,24 @@
+# Cena 012 — Iluminação exclusiva da cápsula
+
+A visibilidade glossy e de transmissao da capsula foi desativada para
+evitar uma imagem secundaria avermelhada no vidro.
+
+Abra scenes/012_bordeaux_capsule.blend. A coleção STUDIO 012 | capsule
+contém uma luz de área elevada e uma fonte de preenchimento frontal.
+O rebatedor de isopor é representado por uma fonte de área de baixa
+potência, com uma placa de referência vinculada para posicionamento.
+As duas fontes usam Light Linking do Cycles com Bottle_Capsule como
+único receptor. O vidro e o rótulo conservam a iluminação da cena 011.
+
+A luz frontal tem 0,15 W e a elevada 0,24 W. Ajuste a potência da fonte
+frontal para controlar a intensidade da faixa escura da cápsula.
+O resultado sai em um único render com a câmera de produto de 100 mm.
+
+Render final em renders/012_bordeaux_capsule.png. O script
+scripts/build_capsule_012.py cria a montagem a partir da 011.
+O script scripts/render_bordeaux_011.py continua válido para renderizar
+a nova cena com --test em 480 × 720 e o modo final em 2400 × 3600.
+
 # Cena 011 — Reflexos do vinho tinto
 
 Abra scenes/011_bordeaux_reflections.blend. As posições manuais dos

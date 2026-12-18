@@ -1,3 +1,16 @@
+# Continuidade atual — cena 012
+
+A visibilidade glossy e de transmissao da capsula foi desativada para
+evitar uma imagem secundaria avermelhada no vidro.
+
+- Cena principal scenes/012_bordeaux_capsule.blend.
+- Coleção STUDIO 012 | capsule com luz elevada e rebatedor frontal
+  simulado por uma fonte de área. Ambas vinculadas apenas a Bottle_Capsule.
+- Preserve a iluminação e a câmera de produto aprovadas na 011.
+- Render final renders/012_bordeaux_capsule.png.
+- Script scripts/build_capsule_012.py. Render com scripts/render_bordeaux_011.py.
+- Prévias 480 × 720 e 16 amostras. Finais 2400 × 3600 e 128 amostras.
+
 # Continuidade atual — cena 011
 
 - Cena principal scenes/011_bordeaux_reflections.blend.

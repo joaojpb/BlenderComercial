@@ -1,3 +1,19 @@
+CONTINUIDADE ATUAL — CENA 012
+
+A visibilidade glossy e de transmissao da capsula foi desativada para
+evitar uma imagem secundaria avermelhada no vidro.
+
+Abra scenes/012_bordeaux_capsule.blend. A montagem da cápsula está em
+STUDIO 012 | capsule. A luz elevada e o preenchimento frontal por
+rebatedor simulado usam Light Linking com Bottle_Capsule como receptor
+exclusivo. A placa de isopor de referência está vinculada à fonte frontal.
+A potência frontal de 0,15 W controla o preenchimento da faixa escura.
+A fonte elevada usa 0,24 W. A câmera e o estúdio de produto vêm da 011.
+
+Render final em renders/012_bordeaux_capsule.png. Script de construção
+scripts/build_capsule_012.py. Use scripts/render_bordeaux_011.py para
+renderizar com --test em baixa qualidade ou sem --test em alta.
+
 CONTINUIDADE ATUAL — CENA 011
 
 Abra scenes/011_bordeaux_reflections.blend. As posições manuais foram
