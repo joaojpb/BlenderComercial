@@ -1,3 +1,17 @@
+# Cena 017 — Textura do papel e hot stamping independente
+
+Abra scenes/017_bordeaux_paper.blend. O papel marfim recebeu uma
+textura procedural inspirada em papel de algodão prensado, combinando
+relevo irregular, microfibras, grão direcional e variação suave de cor.
+O dourado usa a máscara original de hot stamping e um material metálico
+com textura e normal independentes do relevo do papel. A tinta não
+metálica acompanha o grão da superfície.
+
+A iluminação exclusiva do rótulo permanece configurada na cena.
+Render em renders/017_bordeaux_paper.png e detalhe em
+renders/017_label_detail.png. O script scripts/texture_label_017.py
+aplica o acabamento à cena 016. Render final 2400 × 3600/128 amostras.
+
 # Cena 016 — Iluminação exclusiva do rótulo
 
 Abra scenes/016_bordeaux_label.blend. A coleção STUDIO 016 | label

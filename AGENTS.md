@@ -1,3 +1,13 @@
+# Continuidade atual — cena 017
+
+- Cena principal scenes/017_bordeaux_paper.blend.
+- Papel com textura procedural de algodão prensado.
+- Hot stamping dourado com normal e microtextura independentes do papel.
+- Iluminação exclusiva do rótulo herdada da 016.
+- Render renders/017_bordeaux_paper.png e detalhe 017_label_detail.png.
+- Script scripts/texture_label_017.py.
+- Prévias 480 × 720 e 16 amostras. Finais 2400 × 3600 e 128 amostras.
+
 # Continuidade atual — cena 016
 
 - Cena principal scenes/016_bordeaux_label.blend.

@@ -1,3 +1,15 @@
+CONTINUIDADE ATUAL — CENA 017
+
+Abra scenes/017_bordeaux_paper.blend. A textura procedural do papel
+combina relevo irregular, microfibras e grão direcional.
+As letras e ornamentos dourados usam a máscara de hot stamping e
+textura metálica própria. A normal do dourado foi desligada da cadeia
+de relevo do substrato. A tinta escura acompanha a superfície do papel.
+
+Render final em renders/017_bordeaux_paper.png.
+Detalhe em renders/017_label_detail.png.
+Script scripts/texture_label_017.py.
+
 CONTINUIDADE ATUAL — CENA 016
 
 Abra scenes/016_bordeaux_label.blend. A nova coleção STUDIO 016 | label
