@@ -1,3 +1,39 @@
+CONTINUIDADE ATUAL — CENA 007
+
+Abra scenes/007_bordeaux_302mm_studio.blend. A geometria da garrafa
+foi reconstruída a partir das cotas do desenho recebido. A cena usa
+o estúdio de parede branca, papel vegetal e softbox da 006.
+
+Altura 302 mm; diâmetro máximo 75,4 mm; corpo 74,8 mm; acabamento 27 mm.
+Nível nominal 226,5 mm acima da base. Volume da malha ~749,92 mL.
+As curvas intermediárias foram interpretadas visualmente do desenho.
+O render está em renders/007_bordeaux_profile.png.
+
+Use CAM_006_Product para a foto. Para ver a montagem, selecione a camada
+Studio overview e a câmera CAM_006_Studio_Overview.
+Os scripts de reconstrução e validação estão em scripts/. Preserve a
+006 e as versões anteriores ao fazer novos testes.
+
+HISTÓRICO ANTERIOR
+==================
+
+CONTINUIDADE ATUAL — CENA 006
+
+Abra scenes/006_tracing_paper_studio.blend.
+A montagem tem uma parede branca de rebote, papel vegetal translúcido
+e softbox apontado para o papel. A câmera principal é CAM_006_Product.
+O chão está ausente. Para inspecionar o conjunto, use a câmera
+CAM_006_Studio_Overview e a camada Studio overview.
+
+A potência do softbox está em 03 | Softbox light. O material do papel
+é Studio | tracing paper diffusion. A luz Overview | fill só participa
+da camada de inspeção. Os renders 006 estão na pasta renders.
+Os testes anteriores estão em scenes/005b_manual_lighting_tests.blend.
+O script de construção e os comandos estão no README.
+
+HISTÓRICO ANTERIOR
+==================
+
 CONTINUIDADE ATUAL — REVISÃO 005
 
 Abra scenes/005_dark_glass_no_floor.blend. A cena 004 foi preservada.

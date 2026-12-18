@@ -1,3 +1,33 @@
+# Continuidade atual — perfil 007
+
+- Cena principal scenes/007_bordeaux_302mm_studio.blend.
+- A 006 preserva o estúdio anterior. A 005b guarda os testes manuais.
+- Cotas de referência 302 mm de altura, 75,4 mm máximo, corpo 74,8 mm,
+  acabamento 27 mm e nível nominal 75,5 mm abaixo do topo.
+- O volume validado da malha do vinho é aproximadamente 749,92 mL.
+- Scripts scripts/rebuild_bottle_007.py e scripts/validate_bottle_007.py.
+  Preserve cenas anteriores e use caminhos de saída novos.
+- Para luzes, consulte a seção da cena 006 abaixo. A arte dos rótulos
+  continua empacotada e o UV foi preservado.
+
+---
+
+# Continuidade atual — cena 006
+
+- Cena principal scenes/006_tracing_paper_studio.blend.
+- Preserve 005 e a cópia dos testes manuais 005b.
+- O estúdio usa parede branca, papel vegetal e softbox independentes.
+- Use CAM_006_Product para produto. Para a montagem, use
+  CAM_006_Studio_Overview com a camada Studio overview.
+- A luz Overview | fill está excluída da camada de produto.
+- O script scripts/build_studio_006.py reconstrói a cena a partir de 005b
+  e exige um caminho de saída novo. Consulte o README.
+- Mantenha rótulos originais e salve novos testes em outra versão.
+
+Histórico anterior abaixo.
+
+---
+
 # Continuidade atual — revisão 005
 
 - Abra `scenes/005_dark_glass_no_floor.blend` para testes manuais de luz.

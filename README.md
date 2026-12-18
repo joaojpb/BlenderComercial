@@ -1,3 +1,57 @@
+# Cena 007 — Perfil Bordeaux de 302 mm
+
+Abra scenes/007_bordeaux_302mm_studio.blend. O estúdio da 006 permanece
+com parede branca, papel vegetal e softbox. A garrafa foi reconstruída
+com base no desenho dimensional fornecido.
+
+O vidro mede 302 mm de altura, 75,4 mm no ponto mais largo e 74,8 mm
+no corpo. O acabamento tem diâmetro de 27 mm. O nível nominal fica
+75,5 mm abaixo do topo, a 226,5 mm da base. O volume de malha validado
+é aproximadamente 749,92 mL. A espessura do corpo foi ajustada para
+esse volume. As curvas entre as cotas são aproximações do desenho.
+
+O render está em renders/007_bordeaux_profile.png. O script
+scripts/rebuild_bottle_007.py reconstrói o perfil a partir da 006.
+scripts/validate_bottle_007.py verifica as malhas e renderiza.
+Ambos recebem caminhos de saída após --. Use um novo arquivo de cena
+para a reconstrução. O script preserva a arte e o UV dos rótulos.
+
+As cenas 006, 005b e anteriores continuam disponíveis. Consulte a seção
+seguinte para ajustar as luzes e alternar a vista de montagem.
+
+---
+
+# Cena 006 — Parede branca e papel vegetal
+
+Abra scenes/006_tracing_paper_studio.blend. A câmera CAM_006_Product
+enquadra a garrafa. O estúdio contém uma parede branca de rebote, papel
+vegetal translúcido e um softbox atrás do papel. As peças são independentes.
+O chão permanece ausente e o fundo branco é exclusivo da câmera.
+
+Na coleção STUDIO 006 | wall and tracing paper, mova a parede, o papel e
+o softbox à vontade. A potência está em 03 | Softbox light, nas propriedades
+da luz. O corpo e a face do softbox são objetos separados. O material
+Studio | tracing paper diffusion controla a mistura difusa/translúcida.
+
+Para ver a montagem, selecione a camada Studio overview e a câmera
+CAM_006_Studio_Overview como câmera da cena. A luz Overview | fill está
+excluída da camada de produto e serve à inspeção da montagem.
+Os renders estão em renders/006_studio_product.png e
+renders/006_studio_overview.png.
+
+A cena 005 original permanece. Os testes que estavam abertos foram
+preservados em scenes/005b_manual_lighting_tests.blend. O script
+scripts/build_studio_006.py gera a montagem a partir dessa cópia.
+Para reproduzir em outro caminho, abra 005b em segundo plano e passe
+um destino .blend novo e uma pasta de renders após --. O script usa
+OptiX quando disponível e CPU como alternativa.
+
+    blender -b scenes/005b_manual_lighting_tests.blend --python-exit-code 1 -P scripts/build_studio_006.py -- scenes/006_teste.blend renders/teste_006
+
+Histórico anterior abaixo.
+
+---
+
 # Revisão 005 — Vidro escuro sem chão
 
 Abra `scenes/005_dark_glass_no_floor.blend` para continuar os testes de luz.
