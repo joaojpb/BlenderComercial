@@ -1,3 +1,12 @@
+# Continuidade atual — cena 013
+
+- Cena principal scenes/013_bordeaux_capsule_fade.blend.
+- Cápsula com rugosidade 0,39–0,50 e preenchimento frontal 0,17 W.
+- Preserve a câmera e a iluminação do vidro e do rótulo.
+- Render final renders/013_bordeaux_capsule_fade.png.
+- Script scripts/refine_capsule_013.py.
+- Prévias 480 × 720 e 16 amostras. Finais 2400 × 3600 e 128 amostras.
+
 # Continuidade atual — cena 012
 
 A visibilidade glossy e de transmissao da capsula foi desativada para

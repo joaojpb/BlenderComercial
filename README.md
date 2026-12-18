@@ -1,3 +1,15 @@
+# Cena 013 — Transição suave na cápsula
+
+Abra scenes/013_bordeaux_capsule_fade.blend. O reflexo na cápsula
+ganhou bordas mais suaves com a rugosidade do metal acetinado entre
+0,39 e 0,50. A fonte frontal foi ajustada para 0,17 W para compensar
+a alteração do material. A luz elevada continua em 0,24 W.
+O Light Linking da cena 012 mantém ambas as fontes exclusivas da cápsula.
+
+Render em renders/013_bordeaux_capsule_fade.png. O script
+scripts/refine_capsule_013.py aplica o ajuste à cena 012.
+Use scripts/render_bordeaux_011.py para renderizar.
+
 # Cena 012 — Iluminação exclusiva da cápsula
 
 A visibilidade glossy e de transmissao da capsula foi desativada para

@@ -1,3 +1,12 @@
+CONTINUIDADE ATUAL — CENA 013
+
+Abra scenes/013_bordeaux_capsule_fade.blend. A transição dos reflexos
+da cápsula foi suavizada aumentando a rugosidade para 0,39–0,50.
+O rebatedor frontal usa 0,17 W e a luz elevada 0,24 W, ambos com
+Light Linking exclusivo da cápsula.
+Render final em renders/013_bordeaux_capsule_fade.png.
+Script scripts/refine_capsule_013.py.
+
 CONTINUIDADE ATUAL — CENA 012
 
 A visibilidade glossy e de transmissao da capsula foi desativada para
