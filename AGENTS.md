@@ -1,3 +1,23 @@
+# Continuidade atual — cena 020
+
+- Estudo de vinho branco scenes/020_bordeaux_white_wine.blend.
+- Vinho tinto aprovado scenes/019_bordeaux_final.blend.
+- Vidro quase incolor, líquido amarelo-palha e difusor traseiro.
+- Luz de fundo de área WHITE WINE | rear area light, potência 4,5 W.
+- O material e a luz de fundo foram ajustados visualmente para
+  iniciar os estudos de transparência.
+- Render renders/020_bordeaux_white_wine.png.
+- Scripts scripts/build_white_wine_020.py e make_chardonnay_label_020.ps1.
+- Prévias 480 × 720/16 amostras. Final 2400 × 3600/128 amostras.
+
+O painel traseiro foi ampliado para 75 × 65 cm e habilitado em
+reflexão para reduzir o contorno escuro. O preenchimento ambiente é 0,12.
+A referência fotográfica do usuário orientou bordas claras e fundo
+de vidro visível. Há uma comparação experimental apenas com papel branco
+refletivo em scenes/020b_white_wine_paper.blend e
+renders/020b_white_wine_paper_preview.png. Essa alternativa ainda
+precisa de ajuste de uniformidade e é recriada com --paper-only.
+
 # Continuidade atual — cena 019
 
 - Cena principal scenes/019_bordeaux_final.blend.

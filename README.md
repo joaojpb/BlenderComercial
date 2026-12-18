@@ -1,3 +1,42 @@
+# Cena 020 — Garrafa Chardonnay e iluminação de fundo
+
+Abra scenes/020_bordeaux_white_wine.blend para o estudo de vinho branco.
+A cena 019 continua sendo a referência consolidada do vinho tinto.
+
+## Estudo de transparência
+
+- Vidro flint quase incolor, com absorção volumétrica reduzida e
+  interface vidro/líquido derivada da cena Bordeaux.
+- Vinho branco translúcido em tom palha, com volume de absorção
+  ajustado visualmente. A densidade de absorção é 30.
+- Luz de fundo de área atrás da garrafa, com 4,5 W, vinculada
+  ao painel difusor traseiro. O painel é visível por transmissão
+  através do vidro e do vinho.
+- Fundo branco para a câmera, sem chão.
+- Rótulo Cavallo Chardonnay, mantendo o hot stamping e o papel
+  texturizado. Cápsula e iluminações exclusivas preservadas.
+
+Render em renders/020_bordeaux_white_wine.png. A imagem tem
+2400 × 3600 pixels, 128 amostras e lente de 100 mm.
+Os testes de cor e potência da luz de fundo foram feitos visualmente,
+como ponto de partida para o estudo da transparência.
+
+O script scripts/build_white_wine_020.py recebe após -- os caminhos
+do novo arquivo Blender e da pasta de imagens do rótulo.
+scripts/make_chardonnay_label_020.ps1 gera a variante de arte e
+máscara de tinta a partir dos arquivos originais em assets/labels.
+As imagens do Chardonnay estão empacotadas no Blender e salvas em
+assets/labels/chardonnay. Use scripts/render_bordeaux_019.py
+com --test para uma prévia rápida.
+
+O painel traseiro foi ampliado para 75 × 65 cm e habilitado em
+reflexão para reduzir o contorno escuro. O preenchimento ambiente é 0,12.
+A referência fotográfica do usuário orientou bordas claras e fundo
+de vidro visível. Há uma comparação experimental apenas com papel branco
+refletivo em scenes/020b_white_wine_paper.blend e
+renders/020b_white_wine_paper_preview.png. Essa alternativa ainda
+precisa de ajuste de uniformidade e é recriada com --paper-only.
+
 # Cena 019 — Garrafa Bordeaux final para avaliação
 
 O modelo Cavallo de vinho tinto está consolidado em

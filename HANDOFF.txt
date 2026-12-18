@@ -1,3 +1,26 @@
+CONTINUIDADE ATUAL — CENA 020
+
+Abra scenes/020_bordeaux_white_wine.blend para estudar a transparência.
+A cena 019 é a referência aprovada da garrafa de vinho tinto.
+
+A nova cena tem vidro claro, vinho branco tom palha e luz de fundo
+de área que ilumina um painel difusor atrás da garrafa. A potência
+inicial da luz de fundo é 4,5 W. O painel aparece em transmissão
+através do vidro. O rótulo Cavallo Chardonnay mantém o papel
+texturizado e a folha dourada, e as iluminações exclusivas da 019.
+
+Render em renders/020_bordeaux_white_wine.png.
+As imagens do novo rótulo estão em assets/labels/chardonnay.
+Scripts em scripts/build_white_wine_020.py e make_chardonnay_label_020.ps1.
+
+O painel traseiro foi ampliado para 75 × 65 cm e habilitado em
+reflexão para reduzir o contorno escuro. O preenchimento ambiente é 0,12.
+A referência fotográfica do usuário orientou bordas claras e fundo
+de vidro visível. Há uma comparação experimental apenas com papel branco
+refletivo em scenes/020b_white_wine_paper.blend e
+renders/020b_white_wine_paper_preview.png. Essa alternativa ainda
+precisa de ajuste de uniformidade e é recriada com --paper-only.
+
 CONTINUIDADE ATUAL — CENA 019
 
 Abra scenes/019_bordeaux_final.blend. A cena consolida a versão aprovada
