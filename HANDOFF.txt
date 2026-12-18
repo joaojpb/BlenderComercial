@@ -1,3 +1,18 @@
+CONTINUIDADE ATUAL — CENA 011
+
+Abra scenes/011_bordeaux_reflections.blend. As posições manuais foram
+preservadas. A transmissão do rebatedor esquerdo foi desligada após
+comparação de renders. A reflexão principal permanece ativa.
+
+Somente a luz lateral de área está ativa para o produto. A luz de montagem
+foi desativada. Para líquidos transparentes, avalie contraluz em uma cena
+separada. O fundo branco é visível para a câmera pelo mundo.
+
+Render em renders/011_bordeaux_reflections.png. Os recortes de comparação
+estão em renders/011_wall_transmission_on.png e
+renders/011_wall_transmission_off.png. Scripts em scripts/.
+Prévia 480 × 720, 16 amostras. Final 2400 × 3600, 128 amostras.
+
 CONTINUIDADE ATUAL — CENA 010
 
 Abra scenes/010_bordeaux_heel.blend. As posições manuais do usuário

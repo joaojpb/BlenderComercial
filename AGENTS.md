@@ -1,3 +1,16 @@
+# Continuidade atual — cena 011
+
+- Cena principal scenes/011_bordeaux_reflections.blend.
+- Preserve as posições manuais dos rebatedores.
+- Rebatedor e papel com reflexão glossy ativa e transmissão desativada.
+- Somente a luz lateral de área está ativa para o produto.
+- A luz de montagem fica desativada. Avalie contraluz em uma versão
+  específica para líquido transparente.
+- Render renders/011_bordeaux_reflections.png.
+- Prévia 480 × 720 e 16 amostras. Final 2400 × 3600 e 128 amostras.
+- Scripts em scripts/fix_reflections_011.py, compare_wall_011.py e
+  render_bordeaux_011.py.
+
 # Continuidade atual — cena 010
 
 - Cena principal scenes/010_bordeaux_heel.blend.

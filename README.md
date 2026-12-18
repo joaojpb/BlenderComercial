@@ -1,3 +1,23 @@
+# Cena 011 — Reflexos do vinho tinto
+
+Abra scenes/011_bordeaux_reflections.blend. As posições manuais dos
+rebatedores foram preservadas. O reflexo secundário à esquerda vinha
+da transmissão do rebatedor através do vidro. A visibilidade de
+transmissão do rebatedor foi desativada e a reflexão glossy permanece.
+O papel mantém a mesma configuração da cena 010.
+
+A luz lateral de área permanece ativa. A luz de montagem do estúdio
+fica desativada nesta versão. O fundo branco vem do mundo para a câmera.
+Para uma futura garrafa com líquido transparente, crie uma versão própria
+e avalie a iluminação de fundo.
+
+O render final está em renders/011_bordeaux_reflections.png. Os recortes
+renders/011_wall_transmission_on.png e renders/011_wall_transmission_off.png
+mostram a comparação. scripts/compare_wall_011.py gera novos recortes.
+scripts/fix_reflections_011.py aplica a correção a uma cena ajustada.
+scripts/render_bordeaux_011.py usa --test para prévias de 480 × 720 e
+16 amostras. O render final usa 2400 × 3600 e 128 amostras.
+
 # Cena 010 — Reflexo na base
 
 Abra scenes/010_bordeaux_heel.blend. A cena preserva as posições manuais
